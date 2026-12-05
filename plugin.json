@@ -1,0 +1,12 @@
+{
+  "name": "ui-explainer-reel",
+  "displayName": "UI Explainer Reel",
+  "version": "1.0.0",
+  "description": "Generates 9:16 animated UI explainer reels as MP4s from a JSON config using macOS window mockups, karaoke captions, and synthesized lo-fi audio.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Create a 60-second UI explainer reel showing 4 steps to automate my workflow",
+    "Recreate the style of this reference reel with my own brand, accent color, and steps",
+    "Customize the example UI explainer reel config with a blue accent and new captions"
+  ]
+}
